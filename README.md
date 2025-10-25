@@ -1,3 +1,4 @@
 #do400-git-lab
 
-this is example project repository for the CI/CD
+This is example project repository for the CI/CD
+This repository is only a test
